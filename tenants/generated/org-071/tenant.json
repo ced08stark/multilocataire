@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "slug": "org-071",
+  "canary": false,
+  "domains": [
+    "carrieres.org-071.example"
+  ],
+  "defaultLocale": "fr",
+  "tokens": {
+    "color": {
+      "primary": "#252AB1",
+      "onPrimary": "#FFFFFF",
+      "surface": "#111418",
+      "text": "#F2F2F2"
+    },
+    "font": {
+      "family": "merriweather"
+    },
+    "radius": "lg",
+    "density": "compact"
+  },
+  "brand": {
+    "logo": "logo.svg",
+    "name": {
+      "fr": "Municipalité Prairie 71",
+      "en": "Prairie Municipality 71"
+    }
+  },
+  "contact": {
+    "email": "emplois@org-071.example"
+  },
+  "social": [],
+  "sections": [
+    {
+      "type": "hero",
+      "variant": "image",
+      "title": {
+        "fr": "Travailler chez Municipalité Prairie 71",
+        "en": "Work at Prairie Municipality 71"
+      },
+      "subtitle": {
+        "fr": "Rejoignez nos services aux citoyens.",
+        "en": "Join our public services."
+      }
+    },
+    {
+      "type": "jobList",
+      "variant": "cards",
+      "title": {
+        "fr": "Offres d'emploi",
+        "en": "Job openings"
+      },
+      "limit": 5
+    }
+  ],
+  "features": {
+    "jobAlerts": false
+  }
+}

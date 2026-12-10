@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "slug": "org-041",
+  "canary": false,
+  "domains": [
+    "carrieres.org-041.example"
+  ],
+  "defaultLocale": "fr",
+  "tokens": {
+    "color": {
+      "primary": "#2528B1",
+      "onPrimary": "#FFFFFF",
+      "surface": "#F5F8FC",
+      "text": "#14213D"
+    },
+    "font": {
+      "family": "system"
+    },
+    "radius": "sm",
+    "density": "comfortable"
+  },
+  "brand": {
+    "logo": "logo.svg",
+    "name": {
+      "fr": "Studio de jeux Rivière 41",
+      "en": "Rivière Game studio 41"
+    }
+  },
+  "contact": {
+    "email": "emplois@org-041.example"
+  },
+  "social": [],
+  "sections": [
+    {
+      "type": "hero",
+      "variant": "split",
+      "title": {
+        "fr": "Travailler chez Studio de jeux Rivière 41",
+        "en": "Work at Rivière Game studio 41"
+      },
+      "subtitle": {
+        "fr": "Rejoignez nos équipes de production.",
+        "en": "Join our production teams."
+      }
+    },
+    {
+      "type": "jobList",
+      "variant": "table",
+      "title": {
+        "fr": "Offres d'emploi",
+        "en": "Job openings"
+      },
+      "limit": 3
+    }
+  ],
+  "features": {
+    "jobAlerts": false
+  }
+}

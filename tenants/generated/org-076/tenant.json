@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "slug": "org-076",
+  "canary": false,
+  "domains": [
+    "carrieres.org-076.example"
+  ],
+  "defaultLocale": "fr",
+  "tokens": {
+    "color": {
+      "primary": "#1D8727",
+      "onPrimary": "#FFFFFF",
+      "surface": "#F5F8FC",
+      "text": "#14213D"
+    },
+    "font": {
+      "family": "inter"
+    },
+    "radius": "lg",
+    "density": "compact"
+  },
+  "brand": {
+    "logo": "logo.svg",
+    "name": {
+      "fr": "Clinique vétérinaire Prairie 76",
+      "en": "Prairie Veterinary clinic 76"
+    }
+  },
+  "contact": {
+    "email": "emplois@org-076.example"
+  },
+  "social": [],
+  "sections": [
+    {
+      "type": "hero",
+      "variant": "image",
+      "title": {
+        "fr": "Travailler chez Clinique vétérinaire Prairie 76",
+        "en": "Work at Prairie Veterinary clinic 76"
+      },
+      "subtitle": {
+        "fr": "Rejoignez nos cliniques.",
+        "en": "Join our clinics."
+      }
+    },
+    {
+      "type": "values",
+      "variant": "grid",
+      "title": {
+        "fr": "Nos avantages",
+        "en": "Our benefits"
+      },
+      "items": [
+        {
+          "title": {
+            "fr": "Télétravail possible",
+            "en": "Remote work available"
+          },
+          "text": {
+            "fr": "Selon le poste.",
+            "en": "Depending on the role."
+          }
+        },
+        {
+          "title": {
+            "fr": "Régime de retraite",
+            "en": "Pension plan"
+          },
+          "text": {
+            "fr": "Avec contribution de l'employeur.",
+            "en": "With employer contributions."
+          }
+        },
+        {
+          "title": {
+            "fr": "Équipe bienveillante",
+            "en": "A caring team"
+          },
+          "text": {
+            "fr": "L'entraide avant tout.",
+            "en": "Mutual support comes first."
+          }
+        }
+      ]
+    }
+  ],
+  "features": {
+    "jobAlerts": false
+  }
+}

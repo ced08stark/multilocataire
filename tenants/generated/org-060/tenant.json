@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "slug": "org-060",
+  "canary": false,
+  "domains": [
+    "carrieres.org-060.example"
+  ],
+  "defaultLocale": "en",
+  "tokens": {
+    "color": {
+      "primary": "#DD5FD5",
+      "onPrimary": "#141414",
+      "surface": "#F5F8FC",
+      "text": "#14213D"
+    },
+    "font": {
+      "family": "merriweather"
+    },
+    "radius": "sm",
+    "density": "comfortable"
+  },
+  "brand": {
+    "logo": "logo.svg",
+    "name": {
+      "fr": "Musée Estuaire 60",
+      "en": "Estuaire Museum 60"
+    }
+  },
+  "contact": {
+    "email": "emplois@org-060.example"
+  },
+  "social": [],
+  "sections": [
+    {
+      "type": "hero",
+      "variant": "split",
+      "title": {
+        "fr": "Travailler chez Musée Estuaire 60",
+        "en": "Work at Estuaire Museum 60"
+      },
+      "subtitle": {
+        "fr": "Rejoignez nos salles et nos ateliers.",
+        "en": "Join our galleries and workshops."
+      }
+    },
+    {
+      "type": "jobList",
+      "variant": "table",
+      "title": {
+        "fr": "Offres d'emploi",
+        "en": "Job openings"
+      },
+      "limit": 3
+    },
+    {
+      "type": "values",
+      "variant": "list",
+      "title": {
+        "fr": "Nos avantages",
+        "en": "Our benefits"
+      },
+      "items": [
+        {
+          "title": {
+            "fr": "Formation payée",
+            "en": "Paid training"
+          },
+          "text": {
+            "fr": "Pour progresser à votre rythme.",
+            "en": "To grow at your own pace."
+          }
+        },
+        {
+          "title": {
+            "fr": "Assurances collectives",
+            "en": "Group insurance"
+          },
+          "text": {
+            "fr": "Dès le premier jour.",
+            "en": "From day one."
+          }
+        },
+        {
+          "title": {
+            "fr": "Équipe bienveillante",
+            "en": "A caring team"
+          },
+          "text": {
+            "fr": "L'entraide avant tout.",
+            "en": "Mutual support comes first."
+          }
+        }
+      ]
+    }
+  ],
+  "features": {
+    "jobAlerts": false
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "slug": "org-077",
+  "canary": false,
+  "domains": [
+    "carrieres.org-077.example"
+  ],
+  "defaultLocale": "fr",
+  "tokens": {
+    "color": {
+      "primary": "#252CB1",
+      "onPrimary": "#FFFFFF",
+      "surface": "#111418",
+      "text": "#F2F2F2"
+    },
+    "font": {
+      "family": "atkinson"
+    },
+    "radius": "sm",
+    "density": "compact"
+  },
+  "brand": {
+    "logo": "logo.svg",
+    "name": {
+      "fr": "Studio de jeux Rivière 77",
+      "en": "Rivière Game studio 77"
+    }
+  },
+  "contact": {
+    "email": "emplois@org-077.example"
+  },
+  "social": [],
+  "sections": [
+    {
+      "type": "hero",
+      "variant": "split",
+      "title": {
+        "fr": "Travailler chez Studio de jeux Rivière 77",
+        "en": "Work at Rivière Game studio 77"
+      },
+      "subtitle": {
+        "fr": "Rejoignez nos équipes de production.",
+        "en": "Join our production teams."
+      }
+    },
+    {
+      "type": "values",
+      "variant": "list",
+      "title": {
+        "fr": "Nos avantages",
+        "en": "Our benefits"
+      },
+      "items": [
+        {
+          "title": {
+            "fr": "Assurances collectives",
+            "en": "Group insurance"
+          },
+          "text": {
+            "fr": "Dès le premier jour.",
+            "en": "From day one."
+          }
+        },
+        {
+          "title": {
+            "fr": "Équipe bienveillante",
+            "en": "A caring team"
+          },
+          "text": {
+            "fr": "L'entraide avant tout.",
+            "en": "Mutual support comes first."
+          }
+        }
+      ]
+    }
+  ],
+  "features": {
+    "jobAlerts": false
+  }
+}

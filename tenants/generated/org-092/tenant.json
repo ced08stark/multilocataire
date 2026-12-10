@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "slug": "org-092",
+  "canary": false,
+  "domains": [
+    "carrieres.org-092.example"
+  ],
+  "defaultLocale": "fr",
+  "tokens": {
+    "color": {
+      "primary": "#417E1B",
+      "onPrimary": "#FFFFFF",
+      "surface": "#F5F8FC",
+      "text": "#14213D"
+    },
+    "font": {
+      "family": "inter"
+    },
+    "radius": "md",
+    "density": "compact"
+  },
+  "brand": {
+    "logo": "logo.svg",
+    "name": {
+      "fr": "Studio de jeux Estuaire 92",
+      "en": "Estuaire Game studio 92"
+    }
+  },
+  "contact": {
+    "email": "emplois@org-092.example"
+  },
+  "social": [],
+  "sections": [
+    {
+      "type": "hero",
+      "variant": "image",
+      "title": {
+        "fr": "Travailler chez Studio de jeux Estuaire 92",
+        "en": "Work at Estuaire Game studio 92"
+      },
+      "subtitle": {
+        "fr": "Rejoignez nos équipes de production.",
+        "en": "Join our production teams."
+      }
+    },
+    {
+      "type": "jobList",
+      "variant": "cards",
+      "title": {
+        "fr": "Offres d'emploi",
+        "en": "Job openings"
+      },
+      "limit": 5
+    },
+    {
+      "type": "values",
+      "variant": "grid",
+      "title": {
+        "fr": "Nos avantages",
+        "en": "Our benefits"
+      },
+      "items": [
+        {
+          "title": {
+            "fr": "Équipe bienveillante",
+            "en": "A caring team"
+          },
+          "text": {
+            "fr": "L'entraide avant tout.",
+            "en": "Mutual support comes first."
+          }
+        },
+        {
+          "title": {
+            "fr": "Télétravail possible",
+            "en": "Remote work available"
+          },
+          "text": {
+            "fr": "Selon le poste.",
+            "en": "Depending on the role."
+          }
+        },
+        {
+          "title": {
+            "fr": "Formation payée",
+            "en": "Paid training"
+          },
+          "text": {
+            "fr": "Pour progresser à votre rythme.",
+            "en": "To grow at your own pace."
+          }
+        }
+      ]
+    }
+  ],
+  "features": {
+    "jobAlerts": false
+  }
+}

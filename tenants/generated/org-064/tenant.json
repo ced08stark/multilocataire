@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "slug": "org-064",
+  "canary": false,
+  "domains": [
+    "carrieres.org-064.example"
+  ],
+  "defaultLocale": "en",
+  "tokens": {
+    "color": {
+      "primary": "#B14125",
+      "onPrimary": "#FFFFFF",
+      "surface": "#F5F8FC",
+      "text": "#14213D"
+    },
+    "font": {
+      "family": "atkinson"
+    },
+    "radius": "none",
+    "density": "compact"
+  },
+  "brand": {
+    "logo": "logo.svg",
+    "name": {
+      "fr": "Municipalité Érablière 64",
+      "en": "Érablière Municipality 64"
+    }
+  },
+  "contact": {
+    "email": "emplois@org-064.example"
+  },
+  "social": [],
+  "sections": [
+    {
+      "type": "hero",
+      "variant": "split",
+      "title": {
+        "fr": "Travailler chez Municipalité Érablière 64",
+        "en": "Work at Érablière Municipality 64"
+      },
+      "subtitle": {
+        "fr": "Rejoignez nos services aux citoyens.",
+        "en": "Join our public services."
+      }
+    },
+    {
+      "type": "values",
+      "variant": "grid",
+      "title": {
+        "fr": "Nos avantages",
+        "en": "Our benefits"
+      },
+      "items": [
+        {
+          "title": {
+            "fr": "Assurances collectives",
+            "en": "Group insurance"
+          },
+          "text": {
+            "fr": "Dès le premier jour.",
+            "en": "From day one."
+          }
+        },
+        {
+          "title": {
+            "fr": "Télétravail possible",
+            "en": "Remote work available"
+          },
+          "text": {
+            "fr": "Selon le poste.",
+            "en": "Depending on the role."
+          }
+        }
+      ]
+    }
+  ],
+  "features": {
+    "jobAlerts": true
+  }
+}

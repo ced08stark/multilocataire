@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "slug": "cirquenord",
+  "canary": true,
+  "domains": ["jobs.cirquenord.example"],
+  "defaultLocale": "en",
+  "tokens": {
+    "color": { "primary": "#F2C14E", "onPrimary": "#1A1200", "surface": "#16131F", "text": "#F4F1FF" },
+    "font": { "family": "merriweather" },
+    "radius": "none",
+    "density": "compact"
+  },
+  "brand": {
+    "logo": "logo.svg",
+    "name": { "fr": "Compagnie Cirque Nord", "en": "Cirque Nord Company" }
+  },
+  "contact": { "email": "talents@cirquenord.example", "phone": "+1 555 010 3000" },
+  "social": [
+    { "network": "youtube", "url": "https://www.youtube.example/@cirquenord" },
+    { "network": "instagram", "url": "https://www.instagram.example/cirquenord" }
+  ],
+  "sections": [
+    {
+      "type": "hero",
+      "variant": "centered",
+      "title": { "fr": "Montez sur scène, ou faites-la tourner", "en": "Take the stage, or make it run" },
+      "subtitle": {
+        "fr": "Artistes, techniciens et équipes de tournée : rejoignez une troupe en mouvement.",
+        "en": "Artists, technicians and touring crews: join a company on the move."
+      }
+    },
+    {
+      "type": "jobList",
+      "variant": "cards",
+      "title": { "fr": "Auditions et postes", "en": "Auditions and positions" },
+      "limit": 6
+    }
+  ],
+  "features": { "jobAlerts": true }
+}

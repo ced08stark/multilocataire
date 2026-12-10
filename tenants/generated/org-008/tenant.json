@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "slug": "org-008",
+  "canary": false,
+  "domains": [
+    "carrieres.org-008.example"
+  ],
+  "defaultLocale": "fr",
+  "tokens": {
+    "color": {
+      "primary": "#2541B1",
+      "onPrimary": "#FFFFFF",
+      "surface": "#111418",
+      "text": "#F2F2F2"
+    },
+    "font": {
+      "family": "atkinson"
+    },
+    "radius": "md",
+    "density": "compact"
+  },
+  "brand": {
+    "logo": "logo.svg",
+    "name": {
+      "fr": "Studio de jeux Archipel 8",
+      "en": "Archipel Game studio 8"
+    }
+  },
+  "contact": {
+    "email": "emplois@org-008.example"
+  },
+  "social": [],
+  "sections": [
+    {
+      "type": "hero",
+      "variant": "centered",
+      "title": {
+        "fr": "Travailler chez Studio de jeux Archipel 8",
+        "en": "Work at Archipel Game studio 8"
+      },
+      "subtitle": {
+        "fr": "Rejoignez nos équipes de production.",
+        "en": "Join our production teams."
+      }
+    },
+    {
+      "type": "jobList",
+      "variant": "cards",
+      "title": {
+        "fr": "Offres d'emploi",
+        "en": "Job openings"
+      },
+      "limit": 6
+    }
+  ],
+  "features": {
+    "jobAlerts": false
+  }
+}

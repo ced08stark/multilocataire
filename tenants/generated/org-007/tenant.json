@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "slug": "org-007",
+  "canary": false,
+  "domains": [
+    "carrieres.org-007.example"
+  ],
+  "defaultLocale": "fr",
+  "tokens": {
+    "color": {
+      "primary": "#5FDD74",
+      "onPrimary": "#141414",
+      "surface": "#FFFFFF",
+      "text": "#1A1A1A"
+    },
+    "font": {
+      "family": "atkinson"
+    },
+    "radius": "sm",
+    "density": "comfortable"
+  },
+  "brand": {
+    "logo": "logo.svg",
+    "name": {
+      "fr": "Studio de jeux Archipel 7",
+      "en": "Archipel Game studio 7"
+    }
+  },
+  "contact": {
+    "email": "emplois@org-007.example"
+  },
+  "social": [],
+  "sections": [
+    {
+      "type": "hero",
+      "variant": "centered",
+      "title": {
+        "fr": "Travailler chez Studio de jeux Archipel 7",
+        "en": "Work at Archipel Game studio 7"
+      },
+      "subtitle": {
+        "fr": "Rejoignez nos équipes de production.",
+        "en": "Join our production teams."
+      }
+    },
+    {
+      "type": "values",
+      "variant": "grid",
+      "title": {
+        "fr": "Nos avantages",
+        "en": "Our benefits"
+      },
+      "items": [
+        {
+          "title": {
+            "fr": "Régime de retraite",
+            "en": "Pension plan"
+          },
+          "text": {
+            "fr": "Avec contribution de l'employeur.",
+            "en": "With employer contributions."
+          }
+        },
+        {
+          "title": {
+            "fr": "Équipe bienveillante",
+            "en": "A caring team"
+          },
+          "text": {
+            "fr": "L'entraide avant tout.",
+            "en": "Mutual support comes first."
+          }
+        },
+        {
+          "title": {
+            "fr": "Assurances collectives",
+            "en": "Group insurance"
+          },
+          "text": {
+            "fr": "Dès le premier jour.",
+            "en": "From day one."
+          }
+        }
+      ]
+    },
+    {
+      "type": "jobList",
+      "variant": "table",
+      "title": {
+        "fr": "Offres d'emploi",
+        "en": "Job openings"
+      },
+      "limit": 3
+    }
+  ],
+  "features": {
+    "jobAlerts": false
+  }
+}

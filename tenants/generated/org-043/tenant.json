@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "slug": "org-043",
+  "canary": false,
+  "domains": [
+    "carrieres.org-043.example"
+  ],
+  "defaultLocale": "fr",
+  "tokens": {
+    "color": {
+      "primary": "#254BB1",
+      "onPrimary": "#FFFFFF",
+      "surface": "#F5F8FC",
+      "text": "#14213D"
+    },
+    "font": {
+      "family": "merriweather"
+    },
+    "radius": "lg",
+    "density": "compact"
+  },
+  "brand": {
+    "logo": "logo.svg",
+    "name": {
+      "fr": "Transport régional Prairie 43",
+      "en": "Prairie Regional transit 43"
+    }
+  },
+  "contact": {
+    "email": "emplois@org-043.example"
+  },
+  "social": [],
+  "sections": [
+    {
+      "type": "hero",
+      "variant": "image",
+      "title": {
+        "fr": "Travailler chez Transport régional Prairie 43",
+        "en": "Work at Prairie Regional transit 43"
+      },
+      "subtitle": {
+        "fr": "Rejoignez nos lignes et nos garages.",
+        "en": "Join our routes and garages."
+      }
+    },
+    {
+      "type": "jobList",
+      "variant": "table",
+      "title": {
+        "fr": "Offres d'emploi",
+        "en": "Job openings"
+      },
+      "limit": 4
+    },
+    {
+      "type": "values",
+      "variant": "grid",
+      "title": {
+        "fr": "Nos avantages",
+        "en": "Our benefits"
+      },
+      "items": [
+        {
+          "title": {
+            "fr": "Formation payée",
+            "en": "Paid training"
+          },
+          "text": {
+            "fr": "Pour progresser à votre rythme.",
+            "en": "To grow at your own pace."
+          }
+        },
+        {
+          "title": {
+            "fr": "Assurances collectives",
+            "en": "Group insurance"
+          },
+          "text": {
+            "fr": "Dès le premier jour.",
+            "en": "From day one."
+          }
+        },
+        {
+          "title": {
+            "fr": "Régime de retraite",
+            "en": "Pension plan"
+          },
+          "text": {
+            "fr": "Avec contribution de l'employeur.",
+            "en": "With employer contributions."
+          }
+        }
+      ]
+    }
+  ],
+  "features": {
+    "jobAlerts": false
+  }
+}

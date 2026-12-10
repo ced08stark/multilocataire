@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "slug": "org-002",
+  "canary": false,
+  "domains": [
+    "carrieres.org-002.example"
+  ],
+  "defaultLocale": "en",
+  "tokens": {
+    "color": {
+      "primary": "#247EA8",
+      "onPrimary": "#FFFFFF",
+      "surface": "#FFFFFF",
+      "text": "#1A1A1A"
+    },
+    "font": {
+      "family": "atkinson"
+    },
+    "radius": "lg",
+    "density": "comfortable"
+  },
+  "brand": {
+    "logo": "logo.svg",
+    "name": {
+      "fr": "Collège Rivière 2",
+      "en": "Rivière College 2"
+    }
+  },
+  "contact": {
+    "email": "emplois@org-002.example"
+  },
+  "social": [],
+  "sections": [
+    {
+      "type": "hero",
+      "variant": "split",
+      "title": {
+        "fr": "Travailler chez Collège Rivière 2",
+        "en": "Work at Rivière College 2"
+      },
+      "subtitle": {
+        "fr": "Rejoignez nos campus.",
+        "en": "Join our campuses."
+      }
+    },
+    {
+      "type": "values",
+      "variant": "list",
+      "title": {
+        "fr": "Nos avantages",
+        "en": "Our benefits"
+      },
+      "items": [
+        {
+          "title": {
+            "fr": "Assurances collectives",
+            "en": "Group insurance"
+          },
+          "text": {
+            "fr": "Dès le premier jour.",
+            "en": "From day one."
+          }
+        },
+        {
+          "title": {
+            "fr": "Régime de retraite",
+            "en": "Pension plan"
+          },
+          "text": {
+            "fr": "Avec contribution de l'employeur.",
+            "en": "With employer contributions."
+          }
+        },
+        {
+          "title": {
+            "fr": "Formation payée",
+            "en": "Paid training"
+          },
+          "text": {
+            "fr": "Pour progresser à votre rythme.",
+            "en": "To grow at your own pace."
+          }
+        }
+      ]
+    },
+    {
+      "type": "jobList",
+      "variant": "table",
+      "title": {
+        "fr": "Offres d'emploi",
+        "en": "Job openings"
+      },
+      "limit": 4
+    }
+  ],
+  "features": {
+    "jobAlerts": false
+  }
+}

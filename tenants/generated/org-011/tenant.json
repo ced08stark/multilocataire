@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "slug": "org-011",
+  "canary": false,
+  "domains": [
+    "carrieres.org-011.example"
+  ],
+  "defaultLocale": "fr",
+  "tokens": {
+    "color": {
+      "primary": "#1D8752",
+      "onPrimary": "#FFFFFF",
+      "surface": "#FAFAF7",
+      "text": "#222222"
+    },
+    "font": {
+      "family": "merriweather"
+    },
+    "radius": "md",
+    "density": "comfortable"
+  },
+  "brand": {
+    "logo": "logo.svg",
+    "name": {
+      "fr": "Coopérative agricole Érablière 11",
+      "en": "Érablière Farm cooperative 11"
+    }
+  },
+  "contact": {
+    "email": "emplois@org-011.example"
+  },
+  "social": [],
+  "sections": [
+    {
+      "type": "hero",
+      "variant": "split",
+      "title": {
+        "fr": "Travailler chez Coopérative agricole Érablière 11",
+        "en": "Work at Érablière Farm cooperative 11"
+      },
+      "subtitle": {
+        "fr": "Rejoignez nos fermes et nos entrepôts.",
+        "en": "Join our farms and warehouses."
+      }
+    },
+    {
+      "type": "jobList",
+      "variant": "cards",
+      "title": {
+        "fr": "Offres d'emploi",
+        "en": "Job openings"
+      },
+      "limit": 4
+    },
+    {
+      "type": "values",
+      "variant": "grid",
+      "title": {
+        "fr": "Nos avantages",
+        "en": "Our benefits"
+      },
+      "items": [
+        {
+          "title": {
+            "fr": "Formation payée",
+            "en": "Paid training"
+          },
+          "text": {
+            "fr": "Pour progresser à votre rythme.",
+            "en": "To grow at your own pace."
+          }
+        },
+        {
+          "title": {
+            "fr": "Assurances collectives",
+            "en": "Group insurance"
+          },
+          "text": {
+            "fr": "Dès le premier jour.",
+            "en": "From day one."
+          }
+        },
+        {
+          "title": {
+            "fr": "Équipe bienveillante",
+            "en": "A caring team"
+          },
+          "text": {
+            "fr": "L'entraide avant tout.",
+            "en": "Mutual support comes first."
+          }
+        },
+        {
+          "title": {
+            "fr": "Régime de retraite",
+            "en": "Pension plan"
+          },
+          "text": {
+            "fr": "Avec contribution de l'employeur.",
+            "en": "With employer contributions."
+          }
+        }
+      ]
+    }
+  ],
+  "features": {
+    "jobAlerts": false
+  }
+}

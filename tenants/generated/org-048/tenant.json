@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "slug": "org-048",
+  "canary": false,
+  "domains": [
+    "carrieres.org-048.example"
+  ],
+  "defaultLocale": "fr",
+  "tokens": {
+    "color": {
+      "primary": "#B125AC",
+      "onPrimary": "#FFFFFF",
+      "surface": "#111418",
+      "text": "#F2F2F2"
+    },
+    "font": {
+      "family": "atkinson"
+    },
+    "radius": "lg",
+    "density": "compact"
+  },
+  "brand": {
+    "logo": "logo.svg",
+    "name": {
+      "fr": "Transport régional Cap 48",
+      "en": "Cap Regional transit 48"
+    }
+  },
+  "contact": {
+    "email": "emplois@org-048.example"
+  },
+  "social": [],
+  "sections": [
+    {
+      "type": "hero",
+      "variant": "split",
+      "title": {
+        "fr": "Travailler chez Transport régional Cap 48",
+        "en": "Work at Cap Regional transit 48"
+      },
+      "subtitle": {
+        "fr": "Rejoignez nos lignes et nos garages.",
+        "en": "Join our routes and garages."
+      }
+    },
+    {
+      "type": "values",
+      "variant": "grid",
+      "title": {
+        "fr": "Nos avantages",
+        "en": "Our benefits"
+      },
+      "items": [
+        {
+          "title": {
+            "fr": "Équipe bienveillante",
+            "en": "A caring team"
+          },
+          "text": {
+            "fr": "L'entraide avant tout.",
+            "en": "Mutual support comes first."
+          }
+        },
+        {
+          "title": {
+            "fr": "Assurances collectives",
+            "en": "Group insurance"
+          },
+          "text": {
+            "fr": "Dès le premier jour.",
+            "en": "From day one."
+          }
+        },
+        {
+          "title": {
+            "fr": "Formation payée",
+            "en": "Paid training"
+          },
+          "text": {
+            "fr": "Pour progresser à votre rythme.",
+            "en": "To grow at your own pace."
+          }
+        }
+      ]
+    }
+  ],
+  "features": {
+    "jobAlerts": true
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "slug": "org-014",
+  "canary": false,
+  "domains": [
+    "carrieres.org-014.example"
+  ],
+  "defaultLocale": "fr",
+  "tokens": {
+    "color": {
+      "primary": "#5FDDB9",
+      "onPrimary": "#141414",
+      "surface": "#FFFFFF",
+      "text": "#1A1A1A"
+    },
+    "font": {
+      "family": "inter"
+    },
+    "radius": "lg",
+    "density": "compact"
+  },
+  "brand": {
+    "logo": "logo.svg",
+    "name": {
+      "fr": "Municipalité Vallée 14",
+      "en": "Vallée Municipality 14"
+    }
+  },
+  "contact": {
+    "email": "emplois@org-014.example"
+  },
+  "social": [],
+  "sections": [
+    {
+      "type": "hero",
+      "variant": "centered",
+      "title": {
+        "fr": "Travailler chez Municipalité Vallée 14",
+        "en": "Work at Vallée Municipality 14"
+      },
+      "subtitle": {
+        "fr": "Rejoignez nos services aux citoyens.",
+        "en": "Join our public services."
+      }
+    },
+    {
+      "type": "values",
+      "variant": "grid",
+      "title": {
+        "fr": "Nos avantages",
+        "en": "Our benefits"
+      },
+      "items": [
+        {
+          "title": {
+            "fr": "Régime de retraite",
+            "en": "Pension plan"
+          },
+          "text": {
+            "fr": "Avec contribution de l'employeur.",
+            "en": "With employer contributions."
+          }
+        },
+        {
+          "title": {
+            "fr": "Équipe bienveillante",
+            "en": "A caring team"
+          },
+          "text": {
+            "fr": "L'entraide avant tout.",
+            "en": "Mutual support comes first."
+          }
+        },
+        {
+          "title": {
+            "fr": "Télétravail possible",
+            "en": "Remote work available"
+          },
+          "text": {
+            "fr": "Selon le poste.",
+            "en": "Depending on the role."
+          }
+        }
+      ]
+    },
+    {
+      "type": "jobList",
+      "variant": "table",
+      "title": {
+        "fr": "Offres d'emploi",
+        "en": "Job openings"
+      },
+      "limit": 3
+    }
+  ],
+  "features": {
+    "jobAlerts": false
+  }
+}

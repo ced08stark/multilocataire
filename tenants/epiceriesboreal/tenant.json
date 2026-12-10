@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "slug": "epiceriesboreal",
+  "canary": true,
+  "domains": ["emplois.epiceriesboreal.example"],
+  "defaultLocale": "fr",
+  "tokens": {
+    "color": { "primary": "#1E6B3A", "onPrimary": "#FFFFFF", "surface": "#FFFBF2", "text": "#1F2A1F" },
+    "font": { "family": "atkinson" },
+    "radius": "lg",
+    "density": "comfortable"
+  },
+  "brand": {
+    "logo": "logo.svg",
+    "name": { "fr": "Épiceries Boréal", "en": "Boréal Grocers" }
+  },
+  "contact": { "email": "emplois@epiceriesboreal.example" },
+  "social": [{ "network": "instagram", "url": "https://www.instagram.example/epiceriesboreal" }],
+  "sections": [
+    {
+      "type": "hero",
+      "variant": "image",
+      "title": { "fr": "Du frais, du local, et une équipe qui a du cœur", "en": "Fresh, local, and a team with heart" },
+      "subtitle": {
+        "fr": "Caisse, boulangerie, entrepôt : trouvez votre place dans l'une de nos 18 épiceries.",
+        "en": "Cashier, bakery, warehouse: find your place in one of our 18 grocery stores."
+      }
+    },
+    {
+      "type": "values",
+      "variant": "list",
+      "title": { "fr": "Ce qui nous distingue", "en": "What sets us apart" },
+      "items": [
+        {
+          "title": { "fr": "Rabais employé de 15 %", "en": "15% employee discount" },
+          "text": { "fr": "Sur toute l'épicerie, dès la première journée.", "en": "On all groceries, from your first day." }
+        },
+        {
+          "title": { "fr": "Horaires flexibles", "en": "Flexible schedules" },
+          "text": { "fr": "Temps plein, temps partiel ou fins de semaine.", "en": "Full time, part time or weekends." }
+        }
+      ]
+    },
+    {
+      "type": "jobList",
+      "variant": "table",
+      "title": { "fr": "Nos offres d'emploi", "en": "Our job openings" },
+      "limit": 5
+    }
+  ],
+  "features": { "jobAlerts": false }
+}

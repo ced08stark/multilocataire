@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "slug": "org-051",
+  "canary": false,
+  "domains": [
+    "carrieres.org-051.example"
+  ],
+  "defaultLocale": "fr",
+  "tokens": {
+    "color": {
+      "primary": "#7FDD5F",
+      "onPrimary": "#141414",
+      "surface": "#FAFAF7",
+      "text": "#222222"
+    },
+    "font": {
+      "family": "system"
+    },
+    "radius": "md",
+    "density": "compact"
+  },
+  "brand": {
+    "logo": "logo.svg",
+    "name": {
+      "fr": "Coopérative agricole Archipel 51",
+      "en": "Archipel Farm cooperative 51"
+    }
+  },
+  "contact": {
+    "email": "emplois@org-051.example"
+  },
+  "social": [],
+  "sections": [
+    {
+      "type": "hero",
+      "variant": "split",
+      "title": {
+        "fr": "Travailler chez Coopérative agricole Archipel 51",
+        "en": "Work at Archipel Farm cooperative 51"
+      },
+      "subtitle": {
+        "fr": "Rejoignez nos fermes et nos entrepôts.",
+        "en": "Join our farms and warehouses."
+      }
+    },
+    {
+      "type": "jobList",
+      "variant": "table",
+      "title": {
+        "fr": "Offres d'emploi",
+        "en": "Job openings"
+      },
+      "limit": 4
+    }
+  ],
+  "features": {
+    "jobAlerts": false
+  }
+}

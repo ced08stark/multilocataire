@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "slug": "org-042",
+  "canary": false,
+  "domains": [
+    "carrieres.org-042.example"
+  ],
+  "defaultLocale": "en",
+  "tokens": {
+    "color": {
+      "primary": "#B13D25",
+      "onPrimary": "#FFFFFF",
+      "surface": "#111418",
+      "text": "#F2F2F2"
+    },
+    "font": {
+      "family": "system"
+    },
+    "radius": "md",
+    "density": "comfortable"
+  },
+  "brand": {
+    "logo": "logo.svg",
+    "name": {
+      "fr": "Studio de jeux Plateau 42",
+      "en": "Plateau Game studio 42"
+    }
+  },
+  "contact": {
+    "email": "emplois@org-042.example"
+  },
+  "social": [],
+  "sections": [
+    {
+      "type": "hero",
+      "variant": "centered",
+      "title": {
+        "fr": "Travailler chez Studio de jeux Plateau 42",
+        "en": "Work at Plateau Game studio 42"
+      },
+      "subtitle": {
+        "fr": "Rejoignez nos équipes de production.",
+        "en": "Join our production teams."
+      }
+    },
+    {
+      "type": "values",
+      "variant": "grid",
+      "title": {
+        "fr": "Nos avantages",
+        "en": "Our benefits"
+      },
+      "items": [
+        {
+          "title": {
+            "fr": "Télétravail possible",
+            "en": "Remote work available"
+          },
+          "text": {
+            "fr": "Selon le poste.",
+            "en": "Depending on the role."
+          }
+        },
+        {
+          "title": {
+            "fr": "Assurances collectives",
+            "en": "Group insurance"
+          },
+          "text": {
+            "fr": "Dès le premier jour.",
+            "en": "From day one."
+          }
+        },
+        {
+          "title": {
+            "fr": "Régime de retraite",
+            "en": "Pension plan"
+          },
+          "text": {
+            "fr": "Avec contribution de l'employeur.",
+            "en": "With employer contributions."
+          }
+        },
+        {
+          "title": {
+            "fr": "Formation payée",
+            "en": "Paid training"
+          },
+          "text": {
+            "fr": "Pour progresser à votre rythme.",
+            "en": "To grow at your own pace."
+          }
+        }
+      ]
+    }
+  ],
+  "features": {
+    "jobAlerts": false
+  }
+}

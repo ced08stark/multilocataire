@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "slug": "org-005",
+  "canary": false,
+  "domains": [
+    "carrieres.org-005.example"
+  ],
+  "defaultLocale": "en",
+  "tokens": {
+    "color": {
+      "primary": "#9CDD5F",
+      "onPrimary": "#141414",
+      "surface": "#FFFFFF",
+      "text": "#1A1A1A"
+    },
+    "font": {
+      "family": "inter"
+    },
+    "radius": "sm",
+    "density": "compact"
+  },
+  "brand": {
+    "logo": "logo.svg",
+    "name": {
+      "fr": "Municipalité Érablière 5",
+      "en": "Érablière Municipality 5"
+    }
+  },
+  "contact": {
+    "email": "emplois@org-005.example"
+  },
+  "social": [],
+  "sections": [
+    {
+      "type": "hero",
+      "variant": "split",
+      "title": {
+        "fr": "Travailler chez Municipalité Érablière 5",
+        "en": "Work at Érablière Municipality 5"
+      },
+      "subtitle": {
+        "fr": "Rejoignez nos services aux citoyens.",
+        "en": "Join our public services."
+      }
+    },
+    {
+      "type": "values",
+      "variant": "list",
+      "title": {
+        "fr": "Nos avantages",
+        "en": "Our benefits"
+      },
+      "items": [
+        {
+          "title": {
+            "fr": "Formation payée",
+            "en": "Paid training"
+          },
+          "text": {
+            "fr": "Pour progresser à votre rythme.",
+            "en": "To grow at your own pace."
+          }
+        },
+        {
+          "title": {
+            "fr": "Régime de retraite",
+            "en": "Pension plan"
+          },
+          "text": {
+            "fr": "Avec contribution de l'employeur.",
+            "en": "With employer contributions."
+          }
+        }
+      ]
+    },
+    {
+      "type": "jobList",
+      "variant": "cards",
+      "title": {
+        "fr": "Offres d'emploi",
+        "en": "Job openings"
+      },
+      "limit": 5
+    }
+  ],
+  "features": {
+    "jobAlerts": true
+  }
+}

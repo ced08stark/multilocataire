@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "slug": "org-081",
+  "canary": false,
+  "domains": [
+    "carrieres.org-081.example"
+  ],
+  "defaultLocale": "fr",
+  "tokens": {
+    "color": {
+      "primary": "#CC5FDD",
+      "onPrimary": "#141414",
+      "surface": "#FAFAF7",
+      "text": "#222222"
+    },
+    "font": {
+      "family": "inter"
+    },
+    "radius": "sm",
+    "density": "compact"
+  },
+  "brand": {
+    "logo": "logo.svg",
+    "name": {
+      "fr": "Fromagerie Plateau 81",
+      "en": "Plateau Cheese dairy 81"
+    }
+  },
+  "contact": {
+    "email": "emplois@org-081.example"
+  },
+  "social": [],
+  "sections": [
+    {
+      "type": "hero",
+      "variant": "split",
+      "title": {
+        "fr": "Travailler chez Fromagerie Plateau 81",
+        "en": "Work at Plateau Cheese dairy 81"
+      },
+      "subtitle": {
+        "fr": "Rejoignez nos fromageries.",
+        "en": "Join our dairies."
+      }
+    },
+    {
+      "type": "values",
+      "variant": "grid",
+      "title": {
+        "fr": "Nos avantages",
+        "en": "Our benefits"
+      },
+      "items": [
+        {
+          "title": {
+            "fr": "Formation payée",
+            "en": "Paid training"
+          },
+          "text": {
+            "fr": "Pour progresser à votre rythme.",
+            "en": "To grow at your own pace."
+          }
+        },
+        {
+          "title": {
+            "fr": "Équipe bienveillante",
+            "en": "A caring team"
+          },
+          "text": {
+            "fr": "L'entraide avant tout.",
+            "en": "Mutual support comes first."
+          }
+        },
+        {
+          "title": {
+            "fr": "Régime de retraite",
+            "en": "Pension plan"
+          },
+          "text": {
+            "fr": "Avec contribution de l'employeur.",
+            "en": "With employer contributions."
+          }
+        },
+        {
+          "title": {
+            "fr": "Assurances collectives",
+            "en": "Group insurance"
+          },
+          "text": {
+            "fr": "Dès le premier jour.",
+            "en": "From day one."
+          }
+        }
+      ]
+    }
+  ],
+  "features": {
+    "jobAlerts": false
+  }
+}

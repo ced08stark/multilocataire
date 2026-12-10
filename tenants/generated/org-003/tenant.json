@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "slug": "org-003",
+  "canary": false,
+  "domains": [
+    "carrieres.org-003.example"
+  ],
+  "defaultLocale": "fr",
+  "tokens": {
+    "color": {
+      "primary": "#627E1B",
+      "onPrimary": "#FFFFFF",
+      "surface": "#111418",
+      "text": "#F2F2F2"
+    },
+    "font": {
+      "family": "system"
+    },
+    "radius": "none",
+    "density": "comfortable"
+  },
+  "brand": {
+    "logo": "logo.svg",
+    "name": {
+      "fr": "Musée Vallée 3",
+      "en": "Vallée Museum 3"
+    }
+  },
+  "contact": {
+    "email": "emplois@org-003.example"
+  },
+  "social": [],
+  "sections": [
+    {
+      "type": "hero",
+      "variant": "image",
+      "title": {
+        "fr": "Travailler chez Musée Vallée 3",
+        "en": "Work at Vallée Museum 3"
+      },
+      "subtitle": {
+        "fr": "Rejoignez nos salles et nos ateliers.",
+        "en": "Join our galleries and workshops."
+      }
+    },
+    {
+      "type": "values",
+      "variant": "grid",
+      "title": {
+        "fr": "Nos avantages",
+        "en": "Our benefits"
+      },
+      "items": [
+        {
+          "title": {
+            "fr": "Régime de retraite",
+            "en": "Pension plan"
+          },
+          "text": {
+            "fr": "Avec contribution de l'employeur.",
+            "en": "With employer contributions."
+          }
+        },
+        {
+          "title": {
+            "fr": "Assurances collectives",
+            "en": "Group insurance"
+          },
+          "text": {
+            "fr": "Dès le premier jour.",
+            "en": "From day one."
+          }
+        }
+      ]
+    },
+    {
+      "type": "jobList",
+      "variant": "table",
+      "title": {
+        "fr": "Offres d'emploi",
+        "en": "Job openings"
+      },
+      "limit": 6
+    }
+  ],
+  "features": {
+    "jobAlerts": true
+  }
+}

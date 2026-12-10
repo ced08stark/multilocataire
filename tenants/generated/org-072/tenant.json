@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "slug": "org-072",
+  "canary": false,
+  "domains": [
+    "carrieres.org-072.example"
+  ],
+  "defaultLocale": "fr",
+  "tokens": {
+    "color": {
+      "primary": "#8F731E",
+      "onPrimary": "#FFFFFF",
+      "surface": "#FAFAF7",
+      "text": "#222222"
+    },
+    "font": {
+      "family": "atkinson"
+    },
+    "radius": "lg",
+    "density": "comfortable"
+  },
+  "brand": {
+    "logo": "logo.svg",
+    "name": {
+      "fr": "Fromagerie Vallée 72",
+      "en": "Vallée Cheese dairy 72"
+    }
+  },
+  "contact": {
+    "email": "emplois@org-072.example"
+  },
+  "social": [],
+  "sections": [
+    {
+      "type": "hero",
+      "variant": "image",
+      "title": {
+        "fr": "Travailler chez Fromagerie Vallée 72",
+        "en": "Work at Vallée Cheese dairy 72"
+      },
+      "subtitle": {
+        "fr": "Rejoignez nos fromageries.",
+        "en": "Join our dairies."
+      }
+    },
+    {
+      "type": "values",
+      "variant": "list",
+      "title": {
+        "fr": "Nos avantages",
+        "en": "Our benefits"
+      },
+      "items": [
+        {
+          "title": {
+            "fr": "Formation payée",
+            "en": "Paid training"
+          },
+          "text": {
+            "fr": "Pour progresser à votre rythme.",
+            "en": "To grow at your own pace."
+          }
+        },
+        {
+          "title": {
+            "fr": "Équipe bienveillante",
+            "en": "A caring team"
+          },
+          "text": {
+            "fr": "L'entraide avant tout.",
+            "en": "Mutual support comes first."
+          }
+        }
+      ]
+    },
+    {
+      "type": "jobList",
+      "variant": "cards",
+      "title": {
+        "fr": "Offres d'emploi",
+        "en": "Job openings"
+      },
+      "limit": 1
+    }
+  ],
+  "features": {
+    "jobAlerts": false
+  }
+}

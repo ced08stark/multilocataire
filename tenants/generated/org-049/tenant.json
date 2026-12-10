@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "slug": "org-049",
+  "canary": false,
+  "domains": [
+    "carrieres.org-049.example"
+  ],
+  "defaultLocale": "fr",
+  "tokens": {
+    "color": {
+      "primary": "#8170E1",
+      "onPrimary": "#141414",
+      "surface": "#FAFAF7",
+      "text": "#222222"
+    },
+    "font": {
+      "family": "system"
+    },
+    "radius": "md",
+    "density": "compact"
+  },
+  "brand": {
+    "logo": "logo.svg",
+    "name": {
+      "fr": "Clinique vétérinaire Estuaire 49",
+      "en": "Estuaire Veterinary clinic 49"
+    }
+  },
+  "contact": {
+    "email": "emplois@org-049.example"
+  },
+  "social": [],
+  "sections": [
+    {
+      "type": "hero",
+      "variant": "split",
+      "title": {
+        "fr": "Travailler chez Clinique vétérinaire Estuaire 49",
+        "en": "Work at Estuaire Veterinary clinic 49"
+      },
+      "subtitle": {
+        "fr": "Rejoignez nos cliniques.",
+        "en": "Join our clinics."
+      }
+    },
+    {
+      "type": "values",
+      "variant": "list",
+      "title": {
+        "fr": "Nos avantages",
+        "en": "Our benefits"
+      },
+      "items": [
+        {
+          "title": {
+            "fr": "Assurances collectives",
+            "en": "Group insurance"
+          },
+          "text": {
+            "fr": "Dès le premier jour.",
+            "en": "From day one."
+          }
+        },
+        {
+          "title": {
+            "fr": "Équipe bienveillante",
+            "en": "A caring team"
+          },
+          "text": {
+            "fr": "L'entraide avant tout.",
+            "en": "Mutual support comes first."
+          }
+        },
+        {
+          "title": {
+            "fr": "Télétravail possible",
+            "en": "Remote work available"
+          },
+          "text": {
+            "fr": "Selon le poste.",
+            "en": "Depending on the role."
+          }
+        },
+        {
+          "title": {
+            "fr": "Formation payée",
+            "en": "Paid training"
+          },
+          "text": {
+            "fr": "Pour progresser à votre rythme.",
+            "en": "To grow at your own pace."
+          }
+        }
+      ]
+    },
+    {
+      "type": "jobList",
+      "variant": "table",
+      "title": {
+        "fr": "Offres d'emploi",
+        "en": "Job openings"
+      },
+      "limit": 3
+    }
+  ],
+  "features": {
+    "jobAlerts": true
+  }
+}

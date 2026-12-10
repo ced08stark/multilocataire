@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "slug": "org-038",
+  "canary": false,
+  "domains": [
+    "carrieres.org-038.example"
+  ],
+  "defaultLocale": "fr",
+  "tokens": {
+    "color": {
+      "primary": "#5F98DD",
+      "onPrimary": "#141414",
+      "surface": "#FFFFFF",
+      "text": "#1A1A1A"
+    },
+    "font": {
+      "family": "inter"
+    },
+    "radius": "lg",
+    "density": "compact"
+  },
+  "brand": {
+    "logo": "logo.svg",
+    "name": {
+      "fr": "Collège Cap 38",
+      "en": "Cap College 38"
+    }
+  },
+  "contact": {
+    "email": "emplois@org-038.example"
+  },
+  "social": [],
+  "sections": [
+    {
+      "type": "hero",
+      "variant": "centered",
+      "title": {
+        "fr": "Travailler chez Collège Cap 38",
+        "en": "Work at Cap College 38"
+      },
+      "subtitle": {
+        "fr": "Rejoignez nos campus.",
+        "en": "Join our campuses."
+      }
+    },
+    {
+      "type": "values",
+      "variant": "list",
+      "title": {
+        "fr": "Nos avantages",
+        "en": "Our benefits"
+      },
+      "items": [
+        {
+          "title": {
+            "fr": "Télétravail possible",
+            "en": "Remote work available"
+          },
+          "text": {
+            "fr": "Selon le poste.",
+            "en": "Depending on the role."
+          }
+        },
+        {
+          "title": {
+            "fr": "Équipe bienveillante",
+            "en": "A caring team"
+          },
+          "text": {
+            "fr": "L'entraide avant tout.",
+            "en": "Mutual support comes first."
+          }
+        },
+        {
+          "title": {
+            "fr": "Assurances collectives",
+            "en": "Group insurance"
+          },
+          "text": {
+            "fr": "Dès le premier jour.",
+            "en": "From day one."
+          }
+        }
+      ]
+    }
+  ],
+  "features": {
+    "jobAlerts": true
+  }
+}

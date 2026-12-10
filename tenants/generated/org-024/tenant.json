@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "slug": "org-024",
+  "canary": false,
+  "domains": [
+    "carrieres.org-024.example"
+  ],
+  "defaultLocale": "fr",
+  "tokens": {
+    "color": {
+      "primary": "#2C25B1",
+      "onPrimary": "#FFFFFF",
+      "surface": "#FFFFFF",
+      "text": "#1A1A1A"
+    },
+    "font": {
+      "family": "inter"
+    },
+    "radius": "md",
+    "density": "compact"
+  },
+  "brand": {
+    "logo": "logo.svg",
+    "name": {
+      "fr": "Clinique vétérinaire Boréal 24",
+      "en": "Boréal Veterinary clinic 24"
+    }
+  },
+  "contact": {
+    "email": "emplois@org-024.example"
+  },
+  "social": [],
+  "sections": [
+    {
+      "type": "hero",
+      "variant": "split",
+      "title": {
+        "fr": "Travailler chez Clinique vétérinaire Boréal 24",
+        "en": "Work at Boréal Veterinary clinic 24"
+      },
+      "subtitle": {
+        "fr": "Rejoignez nos cliniques.",
+        "en": "Join our clinics."
+      }
+    },
+    {
+      "type": "jobList",
+      "variant": "table",
+      "title": {
+        "fr": "Offres d'emploi",
+        "en": "Job openings"
+      },
+      "limit": 5
+    },
+    {
+      "type": "values",
+      "variant": "list",
+      "title": {
+        "fr": "Nos avantages",
+        "en": "Our benefits"
+      },
+      "items": [
+        {
+          "title": {
+            "fr": "Équipe bienveillante",
+            "en": "A caring team"
+          },
+          "text": {
+            "fr": "L'entraide avant tout.",
+            "en": "Mutual support comes first."
+          }
+        },
+        {
+          "title": {
+            "fr": "Assurances collectives",
+            "en": "Group insurance"
+          },
+          "text": {
+            "fr": "Dès le premier jour.",
+            "en": "From day one."
+          }
+        }
+      ]
+    }
+  ],
+  "features": {
+    "jobAlerts": true
+  }
+}
