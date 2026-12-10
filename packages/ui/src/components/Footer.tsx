@@ -2,6 +2,7 @@ import styles from "./Footer.module.css";
 
 export interface FooterProps {
   brandName: string;
+  /** Les libellés incluent leur ponctuation, propre à chaque langue (« Courriel : », « Email: »). */
   contact: { heading: string; email: string; phone?: string; emailLabel: string; phoneLabel: string };
   social: { heading: string; links: { href: string; label: string }[] };
   /** Mention en bas de page, déjà traduite. */
@@ -17,13 +18,13 @@ export function Footer({ brandName, contact, social, legal }: FooterProps) {
           <ul className={styles.list}>
             <li>
               <a href={`mailto:${contact.email}`}>
-                {contact.emailLabel} : {contact.email}
+                {contact.emailLabel} {contact.email}
               </a>
             </li>
             {contact.phone && (
               <li>
                 <a href={`tel:${contact.phone.replace(/[^+0-9]/g, "")}`}>
-                  {contact.phoneLabel} : {contact.phone}
+                  {contact.phoneLabel} {contact.phone}
                 </a>
               </li>
             )}

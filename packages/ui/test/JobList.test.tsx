@@ -21,7 +21,7 @@ describe("JobCard", () => {
   it("donne au bouton un nom accessible unique et marque la date comme dynamique", async () => {
     const job = jobs[0] as JobSummary;
     const { container } = renderInPage(<JobCard job={job} labels={labels} />);
-    expect(screen.getByRole("link", { name: "Voir l'offre : Technicien·ne" }).getAttribute("href")).toBe("/fr/emplois/a");
+    expect(screen.getByRole("link", { name: "Voir l'offre Technicien·ne" }).getAttribute("href")).toBe("/fr/emplois/a");
     expect(container.querySelector("[data-volatile]")?.textContent).toBe("1 décembre 2026");
     await expectNoA11yViolations(container);
   });

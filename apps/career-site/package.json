@@ -1,0 +1,29 @@
+{
+  "name": "@careers/career-site",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Une seule application Next.js pour tous les sites carrières.",
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@careers/tenant-registry": "workspace:*",
+    "@careers/tenant-schema": "workspace:*",
+    "@careers/ui": "workspace:*",
+    "next": "15.5.29",
+    "react": "19.2.9",
+    "react-dom": "19.2.9"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.8",
+    "@types/react": "19.2.18",
+    "@types/react-dom": "19.2.7",
+    "typescript": "5.9.3",
+    "vitest": "3.2.7"
+  }
+}

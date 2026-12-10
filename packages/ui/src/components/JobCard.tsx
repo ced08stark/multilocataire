@@ -49,7 +49,7 @@ export function JobCard({ job, labels, headingLevel = 3 }: JobCardProps) {
       <div className={styles.action}>
         <Button href={job.href} variant="secondary">
           {labels.viewJob}
-          <VisuallyHidden> : {job.title}</VisuallyHidden>
+          <VisuallyHidden> {job.title}</VisuallyHidden>
         </Button>
       </div>
     </article>

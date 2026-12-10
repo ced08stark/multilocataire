@@ -1,0 +1,27 @@
+.job {
+  display: grid;
+  gap: var(--space-4);
+  justify-items: start;
+  max-width: var(--content-max-width);
+  margin-inline: auto;
+  padding: var(--space-8) var(--space-6);
+}
+
+.title {
+  font-size: var(--font-size-2xl);
+}
+
+.meta {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: var(--space-1) var(--space-4);
+  margin: 0;
+}
+
+.meta dt {
+  font-weight: var(--font-weight-bold);
+}
+
+.meta dd {
+  margin: 0;
+}

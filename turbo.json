@@ -5,7 +5,8 @@
     "build": {
       "dependsOn": ["^build"],
       "inputs": ["$TURBO_DEFAULT$", "../../tenants/**"],
-      "outputs": [".next/**", "!.next/cache/**", "dist/**", "tenant.schema.json"]
+      "env": ["NEXT_OUTPUT"],
+      "outputs": [".next/**", "!.next/cache/**", "tenant.schema.json"]
     },
     "typecheck": {
       "dependsOn": ["^typecheck"]
