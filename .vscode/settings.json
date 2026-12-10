@@ -1,0 +1,8 @@
+{
+  "json.schemas": [
+    {
+      "fileMatch": ["tenants/**/tenant.json"],
+      "url": "./packages/tenant-schema/tenant.schema.json"
+    }
+  ]
+}
