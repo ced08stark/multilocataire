@@ -1,0 +1,39 @@
+.section {
+  padding: var(--space-8) var(--space-6);
+}
+
+.inner {
+  display: grid;
+  gap: var(--space-6);
+  max-width: var(--content-max-width);
+  margin-inline: auto;
+}
+
+.title {
+  font-size: var(--font-size-xl);
+}
+
+.items {
+  display: grid;
+  gap: var(--space-6);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.grid .items {
+  grid-template-columns: repeat(auto-fill, minmax(var(--card-min-width), 1fr));
+}
+
+.item {
+  display: grid;
+  gap: var(--space-2);
+  padding-inline-start: var(--space-4);
+  border-inline-start-width: var(--focus-ring-width);
+  border-inline-start-style: solid;
+  border-inline-start-color: var(--color-primary);
+}
+
+.itemTitle {
+  font-size: var(--font-size-lg);
+}

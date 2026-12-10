@@ -1,0 +1,78 @@
+.hero {
+  padding: var(--space-12) var(--space-6);
+}
+
+.inner {
+  display: grid;
+  gap: var(--space-8);
+  align-items: center;
+  max-width: var(--content-max-width);
+  margin-inline: auto;
+}
+
+.text {
+  display: grid;
+  gap: var(--space-4);
+  justify-items: start;
+  max-width: var(--text-max-width);
+}
+
+.title {
+  font-size: var(--font-size-2xl);
+}
+
+.subtitle {
+  font-size: var(--font-size-lg);
+}
+
+/* split : texte sur la surface, panneau de marque à côté */
+.media {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: var(--hero-media-size);
+  padding: var(--space-8);
+  border-radius: var(--radius);
+  background-color: var(--color-primary);
+}
+
+.media img {
+  width: var(--hero-media-size);
+  height: var(--hero-media-size);
+}
+
+@container (min-width: 48rem) {
+  .split .inner {
+    grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+  }
+}
+
+/* centered : bandeau de couleur primaire, texte centré */
+.centered {
+  background-color: var(--color-primary);
+  color: var(--color-on-primary);
+  --color-focus: var(--color-on-primary);
+}
+
+.centered .text {
+  justify-items: center;
+  margin-inline: auto;
+  text-align: center;
+}
+
+/* image : bandeau décoratif, texte sur un panneau plein pour garantir le contraste */
+.image {
+  background-color: var(--color-border);
+  background-image:
+    radial-gradient(circle at 15% 30%, var(--color-primary) 0 18%, transparent 18.5%),
+    radial-gradient(circle at 85% 75%, var(--color-primary) 0 24%, transparent 24.5%),
+    radial-gradient(circle at 60% 10%, var(--color-surface) 0 10%, transparent 10.5%);
+}
+
+.image .text {
+  padding: var(--space-8);
+  border-radius: var(--radius);
+  background-color: var(--color-primary);
+  color: var(--color-on-primary);
+  --color-focus: var(--color-on-primary);
+}

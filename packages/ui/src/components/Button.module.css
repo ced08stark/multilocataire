@@ -1,0 +1,35 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  min-height: var(--target-size);
+  padding: var(--space-2) var(--space-4);
+  border: var(--border-width) solid transparent;
+  border-radius: var(--radius);
+  font: inherit;
+  font-weight: var(--font-weight-bold);
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.primary {
+  background-color: var(--color-primary);
+  color: var(--color-on-primary);
+}
+
+.secondary {
+  background-color: transparent;
+  border-color: currentColor;
+  color: var(--color-text);
+}
+
+.inverse {
+  background-color: var(--color-on-primary);
+  color: var(--color-primary);
+  --color-focus: var(--color-on-primary);
+}
+
+.button:hover {
+  text-decoration: underline;
+}

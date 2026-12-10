@@ -1,0 +1,38 @@
+.card {
+  display: grid;
+  gap: var(--space-3);
+  align-content: start;
+  height: 100%;
+  padding: var(--space-6);
+  border: var(--border-width) solid var(--color-border);
+  border-radius: var(--radius);
+}
+
+.title {
+  font-size: var(--font-size-lg);
+}
+
+.meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1) var(--space-4);
+  margin: 0;
+  font-size: var(--font-size-sm);
+}
+
+.meta div {
+  display: flex;
+  gap: var(--space-1);
+}
+
+.meta dt {
+  font-weight: var(--font-weight-bold);
+}
+
+.meta dd {
+  margin: 0;
+}
+
+.action {
+  margin-top: var(--space-2);
+}

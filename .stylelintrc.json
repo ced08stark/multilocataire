@@ -20,7 +20,7 @@
         "/^margin/",
         "/gap$/",
         "/^border(-(top|right|bottom|left|block|inline)(-(start|end))?)?(-width)?$/",
-        "/^outline/",
+        "/^outline-(width|color|offset)$/",
         "box-shadow",
         "/^(min-|max-)?(width|height|inline-size|block-size)$/",
         "/^inset/",
@@ -32,6 +32,7 @@
       {
         "ignoreValues": ["0", "auto", "none", "inherit", "transparent", "currentColor", "100%", "fit-content", "max-content", "min-content"],
         "ignoreFunctions": false,
+        "expandShorthand": true,
         "disableFix": true,
         "message": "Valeur codée en dur interdite pour « ${property} » : utilisez une variable CSS issue des design tokens (var(--…))."
       }
