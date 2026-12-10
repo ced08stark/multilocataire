@@ -1,0 +1,40 @@
+{
+  "plugins": ["stylelint-declaration-strict-value"],
+  "rules": {
+    "color-no-hex": true,
+    "color-named": "never",
+    "function-disallowed-list": ["rgb", "rgba", "hsl", "hsla", "hwb", "lab", "lch", "oklab", "oklch", "color"],
+    "scale-unlimited/declaration-strict-value": [
+      [
+        "/color$/",
+        "background",
+        "fill",
+        "stroke",
+        "font",
+        "font-family",
+        "font-size",
+        "font-weight",
+        "line-height",
+        "/radius$/",
+        "/^padding/",
+        "/^margin/",
+        "/gap$/",
+        "/^border(-(top|right|bottom|left|block|inline)(-(start|end))?)?(-width)?$/",
+        "/^outline/",
+        "box-shadow",
+        "/^(min-|max-)?(width|height|inline-size|block-size)$/",
+        "/^inset/",
+        "top",
+        "right",
+        "bottom",
+        "left"
+      ],
+      {
+        "ignoreValues": ["0", "auto", "none", "inherit", "transparent", "currentColor", "100%", "fit-content", "max-content", "min-content"],
+        "ignoreFunctions": false,
+        "disableFix": true,
+        "message": "Valeur codée en dur interdite pour « ${property} » : utilisez une variable CSS issue des design tokens (var(--…))."
+      }
+    ]
+  }
+}
