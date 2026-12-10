@@ -1,0 +1,23 @@
+{
+  "name": "@careers/tenant-registry",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Chargement, validation et mise en cache des configurations d'organisations ; résolution par nom de domaine.",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@careers/tenant-schema": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.8",
+    "typescript": "5.9.3",
+    "vitest": "3.2.7"
+  }
+}
