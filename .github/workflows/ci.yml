@@ -1,0 +1,151 @@
+# Une seule chaîne : valider → construire → tester → comparer → versionner → livrer.
+# Les jobs 1 à 5 tournent sur chaque demande de fusion ; la livraison seulement sur main.
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    name: 1. Valider les configurations
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: ./.github/actions/setup
+      - run: pnpm tenants:validate
+      - name: Code et configuration jamais modifiés ensemble
+        if: github.event_name == 'pull_request'
+        run: bash scripts/check-paths.sh origin/${{ github.base_ref }}
+      - name: Un changeset pour toute modification d'un paquet
+        if: github.event_name == 'pull_request'
+        run: pnpm changeset status --since=origin/${{ github.base_ref }}
+
+  build:
+    name: 2. Construire (lint, types, build)
+    needs: validate
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/setup
+      - run: pnpm lint
+      - run: pnpm typecheck
+      - run: pnpm build
+
+  test:
+    name: 3. Tests unitaires
+    needs: validate
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/setup
+      - run: pnpm test
+
+  compare-real:
+    name: 4a. Comparer · 3 organisations réelles
+    needs: [build, test]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/setup
+      - run: pnpm exec playwright install --with-deps chromium
+      - name: Tests visuels et d'accessibilité
+        run: pnpm exec playwright test
+      - name: Rapport HTML des différences
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: rapport-organisations-reelles
+          path: playwright-report/
+          retention-days: 14
+
+  compare-generated:
+    name: 4b. Comparer · 100 organisations (groupe ${{ matrix.shard }}/4)
+    needs: [build, test]
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [1, 2, 3, 4]
+    env:
+      TENANTS: generated
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/setup
+      - run: pnpm exec playwright install --with-deps chromium
+      - run: pnpm exec playwright test --shard=${{ matrix.shard }}/4 --reporter=blob
+      - if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: blob-report-${{ matrix.shard }}
+          path: blob-report/
+          retention-days: 1
+
+  report-generated:
+    name: 4c. Rapport · 100 organisations
+    if: ${{ !cancelled() }}
+    needs: compare-generated
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/setup
+      - uses: actions/download-artifact@v4
+        with:
+          path: all-blob-reports
+          pattern: blob-report-*
+          merge-multiple: true
+      - run: pnpm exec playwright merge-reports --reporter html ./all-blob-reports
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rapport-100-organisations
+          path: playwright-report/
+          retention-days: 14
+
+  version:
+    name: 5. Versionner (Changesets)
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    needs: [compare-real, compare-generated]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/setup
+      - name: Demande « Version Packages » (version de @careers/ui et CHANGELOG)
+        uses: changesets/action@v1
+        with:
+          version: pnpm changeset version
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+  deploy:
+    name: 6. Livrer · une image, une révision, 100 sites
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    needs: version
+    runs-on: ubuntu-latest
+    environment: production
+    env:
+      # Sans identifiants Azure (dépôt public), le déploiement affiche ses commandes sans les exécuter.
+      DRY_RUN: ${{ secrets.AZURE_CREDENTIALS == '' && 'true' || 'false' }}
+      AZ_RESOURCE_GROUP: ${{ vars.AZ_RESOURCE_GROUP || 'rg-careers' }}
+      AZ_ACR_NAME: ${{ vars.AZ_ACR_NAME || 'acrcareers' }}
+      AZ_CONTAINER_APP: ${{ vars.AZ_CONTAINER_APP || 'career-sites' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/setup
+      - if: env.DRY_RUN == 'false'
+        uses: azure/login@v2
+        with:
+          creds: ${{ secrets.AZURE_CREDENTIALS }}
+      - run: bash infra/azure/deploy.sh "${{ github.sha }}"

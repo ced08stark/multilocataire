@@ -11,7 +11,7 @@ const input = (overrides: Partial<RouteInput>): RouteInput => ({
   pathname: "/fr",
   searchParams: new URLSearchParams(),
   devTenantCookie: undefined,
-  isDev: false,
+  tenantParamAllowed: false,
   ...overrides,
 });
 
@@ -33,13 +33,13 @@ describe("routeRequest", () => {
     expect(await routeRequest(input({ pathname: "/api/jobs" }), lookup)).toEqual({ type: "next", slug: "alpha" });
   });
 
-  it("en développement, mémorise ?tenant= puis le retire de l'URL", async () => {
-    const decision = await routeRequest(input({ host: "localhost", pathname: "/fr", searchParams: new URLSearchParams("tenant=alpha&x=1"), isDev: true }), lookup);
+  it("en développement ou en aperçu, mémorise ?tenant= puis le retire de l'URL", async () => {
+    const decision = await routeRequest(input({ host: "localhost", pathname: "/fr", searchParams: new URLSearchParams("tenant=alpha&x=1"), tenantParamAllowed: true }), lookup);
     expect(decision).toEqual({ type: "redirect", location: "/fr?x=1", devTenant: "alpha" });
-    expect(await routeRequest(input({ host: "localhost", devTenantCookie: "alpha", isDev: true }), lookup)).toMatchObject({ type: "rewrite" });
+    expect(await routeRequest(input({ host: "localhost", devTenantCookie: "alpha", tenantParamAllowed: true }), lookup)).toMatchObject({ type: "rewrite" });
   });
 
-  it("en production, ignore ?tenant= et le témoin", async () => {
+  it("ailleurs en production, ignore ?tenant= et le témoin", async () => {
     const decision = await routeRequest(input({ host: "localhost", searchParams: new URLSearchParams("tenant=alpha"), devTenantCookie: "alpha" }), lookup);
     expect(decision).toEqual({ type: "notFound" });
   });

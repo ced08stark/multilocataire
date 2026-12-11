@@ -1,5 +1,5 @@
 import { NextResponse, type NextRequest } from "next/server";
-import { registry } from "./lib/registry";
+import { isPreviewHost, registry } from "./lib/registry";
 import { DEV_TENANT_COOKIE, routeRequest, TENANT_HEADER } from "./lib/route-request";
 
 export const config = {
@@ -9,13 +9,14 @@ export const config = {
 };
 
 export async function middleware(request: NextRequest) {
+  const host = request.headers.get("host") ?? "";
   const decision = await routeRequest(
     {
-      host: request.headers.get("host") ?? "",
+      host,
       pathname: request.nextUrl.pathname,
       searchParams: request.nextUrl.searchParams,
       devTenantCookie: request.cookies.get(DEV_TENANT_COOKIE)?.value,
-      isDev: process.env.NODE_ENV !== "production",
+      tenantParamAllowed: process.env.NODE_ENV !== "production" || isPreviewHost(host),
     },
     registry.getTenantByHost,
   );

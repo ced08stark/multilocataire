@@ -13,6 +13,11 @@ export interface TenantRegistryOptions {
   /** En développement seulement : localhost sert une organisation par défaut, ou celle demandée par ?tenant=. */
   devMode?: boolean;
   defaultDevSlug?: string;
+  /**
+   * Hôtes d'aperçu (ex. URL de la révision « canary » d'Azure Container Apps) : comme localhost en développement,
+   * ils servent l'organisation demandée par ?tenant=, pour vérifier les sites témoins avant de leur donner du trafic.
+   */
+  isPreviewHost?: (hostname: string) => boolean;
   now?: () => number;
 }
 
@@ -30,7 +35,7 @@ export function normalizeHost(host: string): string {
 }
 
 export function createTenantRegistry(container: BlobContainerLike, options: TenantRegistryOptions = {}) {
-  const { ttlMs = 60_000, devMode = false, defaultDevSlug, now = Date.now } = options;
+  const { ttlMs = 60_000, devMode = false, defaultDevSlug, isPreviewHost = () => false, now = Date.now } = options;
   let cached: { index: Promise<TenantIndex>; loadedAt: number } | undefined;
   /** Dernière version valide de chaque fichier tenant.json. */
   const lastKnownGood = new Map<string, Tenant>();
@@ -102,15 +107,15 @@ export function createTenantRegistry(container: BlobContainerLike, options: Tena
 
   return {
     /**
-     * Retrouve l'organisation à partir du nom de domaine. Sur localhost, en développement seulement,
-     * `devSlug` (issu de ?tenant=) ou l'organisation par défaut est servie.
+     * Retrouve l'organisation à partir du nom de domaine. Sur localhost (en développement seulement)
+     * et sur un hôte d'aperçu, `devSlug` (issu de ?tenant=) ou l'organisation par défaut est servie.
      */
     async getTenantByHost(host: string, devSlug?: string): Promise<Tenant | undefined> {
       const index = await getIndex();
       const hostname = normalizeHost(host);
       const tenant = index.byDomain.get(hostname);
       if (tenant) return tenant;
-      if (devMode && LOCAL_HOSTS.has(hostname)) {
+      if ((devMode && LOCAL_HOSTS.has(hostname)) || isPreviewHost(hostname)) {
         const slug = devSlug ?? defaultDevSlug;
         return slug ? index.bySlug.get(slug) : undefined;
       }

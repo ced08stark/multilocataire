@@ -1,0 +1,41 @@
+# Met à jour les captures de référence sur Linux (même rendu que la CI), puis les pousse sur la branche.
+# À lancer : 1) une fois après la création du dépôt ; 2) sur une branche dont la différence visuelle
+# a été relue et approuvée dans le rapport HTML. Les captures mises à jour sont ensuite relues comme du code.
+name: Mettre à jour les captures de référence
+
+on:
+  workflow_dispatch:
+    inputs:
+      tenants:
+        description: "Organisations : real (3), generated (100) ou all"
+        required: true
+        default: all
+        type: choice
+        options: [all, real, generated]
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/setup
+      - run: pnpm exec playwright install --with-deps chromium
+      - name: Organisations réelles
+        if: inputs.tenants != 'generated'
+        run: pnpm exec playwright test --project=visual --update-snapshots
+      - name: Organisations générées
+        if: inputs.tenants != 'real'
+        run: pnpm exec playwright test --project=visual --update-snapshots
+        env:
+          TENANTS: generated
+      - name: Pousser les nouvelles références
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add tests/visual/__screenshots__
+          git diff --cached --quiet && { echo "Aucune capture modifiée."; exit 0; }
+          git commit -m "test(visual): mise à jour des captures de référence (Linux)"
+          git push

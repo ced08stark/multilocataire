@@ -1,0 +1,9 @@
+**/node_modules
+**/.next
+**/.turbo
+playwright-report
+test-results
+blob-report
+tests/visual/__screenshots__
+.git
+.env*

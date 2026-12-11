@@ -94,6 +94,15 @@ describe("mode développement", () => {
     expect(await registry.getTenantByHost("localhost:3000", "beta")).toBeUndefined();
   });
 
+  it("accepte ?tenant= sur un hôte d'aperçu (révision canary), même en production", async () => {
+    const registry = createTenantRegistry(twoTenants().container, {
+      isPreviewHost: (host) => host.includes("---canary."),
+      defaultDevSlug: "alpha",
+    });
+    expect((await registry.getTenantByHost("app---canary.env.example", "beta"))?.config.slug).toBe("beta");
+    expect(await registry.getTenantByHost("app.env.example", "beta")).toBeUndefined();
+  });
+
   it("n'accepte ?tenant= que sur localhost", async () => {
     const registry = createTenantRegistry(twoTenants().container, { devMode: true, defaultDevSlug: "alpha" });
     expect(await registry.getTenantByHost("autre.example", "beta")).toBeUndefined();

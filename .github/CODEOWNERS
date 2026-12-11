@@ -1,0 +1,9 @@
+# Code et configuration ont des responsables distincts : une demande de fusion qui touche l'un
+# ne peut pas être approuvée par les responsables de l'autre. Dans une vraie organisation GitHub,
+# remplacer par des équipes, par exemple @<org>/bibliotheque et @<org>/configuration-organisations.
+
+/packages/                    @ced08stark
+/apps/                        @ced08stark
+/tenants/                     @ced08stark
+/tests/visual/__screenshots__/ @ced08stark
+/infra/                       @ced08stark

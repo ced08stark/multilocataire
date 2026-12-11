@@ -15,7 +15,8 @@ export interface RouteInput {
   pathname: string;
   searchParams: URLSearchParams;
   devTenantCookie: string | undefined;
-  isDev: boolean;
+  /** Vrai en développement et sur un hôte d'aperçu : ?tenant= y choisit l'organisation. */
+  tenantParamAllowed: boolean;
 }
 
 /**
@@ -23,22 +24,22 @@ export interface RouteInput {
  * Le slug reste interne (réécriture) : il n'apparaît jamais dans l'URL publique.
  */
 export async function routeRequest(
-  { host, pathname, searchParams, devTenantCookie, isDev }: RouteInput,
+  { host, pathname, searchParams, devTenantCookie, tenantParamAllowed }: RouteInput,
   getTenantByHost: (host: string, devSlug?: string) => Promise<Tenant | undefined>,
 ): Promise<RouteDecision> {
   // Les chemins internes ne sont jamais accessibles directement.
   if (pathname === "/sites" || pathname.startsWith("/sites/")) return { type: "notFound" };
 
-  // Développement : ?tenant=slug est mémorisé dans un témoin, puis retiré de l'URL.
+  // Développement et aperçu : ?tenant=slug est mémorisé dans un témoin, puis retiré de l'URL.
   const requested = searchParams.get("tenant");
-  if (isDev && requested !== null) {
+  if (tenantParamAllowed && requested !== null) {
     const rest = new URLSearchParams(searchParams);
     rest.delete("tenant");
     const query = rest.size > 0 ? `?${rest}` : "";
     return { type: "redirect", location: `${pathname}${query}`, devTenant: requested };
   }
 
-  const tenant = await getTenantByHost(host, isDev ? devTenantCookie : undefined);
+  const tenant = await getTenantByHost(host, tenantParamAllowed ? devTenantCookie : undefined);
   if (!tenant) return { type: "notFound" };
   const { slug, defaultLocale } = tenant.config;
 

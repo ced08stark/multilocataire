@@ -17,11 +17,14 @@
     "test:visual": "playwright test --project=visual",
     "test:a11y": "playwright test --project=a11y",
     "test:visual:generated": "cross-env TENANTS=generated playwright test --project=visual",
-    "test:all": "pnpm tenants:validate && pnpm lint && pnpm test && playwright test"
+    "test:all": "pnpm tenants:validate && pnpm lint && pnpm test && playwright test",
+    "changeset": "changeset",
+    "check:paths": "bash scripts/check-paths.sh"
   },
   "devDependencies": {
     "@axe-core/playwright": "4.14.1",
     "@careers/tenant-schema": "workspace:*",
+    "@changesets/cli": "2.31.1",
     "@eslint/js": "9.39.5",
     "@playwright/test": "1.66.0",
     "@types/node": "22.20.8",
