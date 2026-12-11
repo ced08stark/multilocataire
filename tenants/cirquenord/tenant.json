@@ -5,7 +5,7 @@
   "domains": ["jobs.cirquenord.example"],
   "defaultLocale": "en",
   "tokens": {
-    "color": { "primary": "#F2C14E", "onPrimary": "#1A1200", "surface": "#16131F", "text": "#F4F1FF" },
+    "color": { "primary": "#ffffff", "onPrimary": "#1A1200", "surface": "#16131F", "text": "#F4F1FF" },
     "font": { "family": "merriweather" },
     "radius": "none",
     "density": "compact"
