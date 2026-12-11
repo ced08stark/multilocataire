@@ -1,5 +1,10 @@
+# Les deux formes sont nécessaires : « az acr build » ne fait pas
+# correspondre « **/x » au dossier x situé à la racine.
+node_modules
 **/node_modules
+.next
 **/.next
+.turbo
 **/.turbo
 playwright-report
 test-results
