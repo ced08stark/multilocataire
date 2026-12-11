@@ -2,7 +2,8 @@ import { readdirSync, readFileSync } from "node:fs";
 import { join, resolve } from "node:path";
 import type { TenantConfigInput } from "@careers/tenant-schema";
 
-export const PORT = 3200;
+/** Au-dessus de 15000 : sous Windows, Hyper-V/WSL peut réserver des ports plus bas (EACCES au démarrage). */
+export const PORT = 23200;
 
 /** Les pages clés comparées pour chaque organisation. */
 export const KEY_PAGES = [
