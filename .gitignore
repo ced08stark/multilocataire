@@ -12,3 +12,8 @@ test-results/
 blob-report/
 .DS_Store
 Thumbs.db
+
+# Références visuelles des 100 organisations générées : produites sur Linux par la CI
+# (workflow « update-snapshots »), jamais depuis un poste Windows ou macOS.
+tests/visual/__screenshots__/org-*-win32.png
+tests/visual/__screenshots__/org-*-darwin.png

@@ -1,3 +1,4 @@
+/* Règles de base sans spécificité (:where) : la classe d'un composant l'emporte toujours. */
 .root {
   container-type: inline-size;
   min-height: var(--viewport-min-height);
@@ -10,27 +11,25 @@
   line-height: var(--line-height-body);
 }
 
-.root * {
+:where(.root) * {
   box-sizing: border-box;
 }
 
-.root :focus-visible {
+:where(.root) :focus-visible {
   outline: var(--focus-ring-width) solid var(--color-focus);
   outline-offset: var(--focus-ring-offset);
 }
 
-.root a {
+:where(.root) a {
   color: inherit;
 }
 
-.root h1,
-.root h2,
-.root h3 {
+:where(.root) :is(h1, h2, h3) {
   line-height: var(--line-height-heading);
   margin: 0;
 }
 
-.root p {
+:where(.root) p {
   margin: 0;
 }
 

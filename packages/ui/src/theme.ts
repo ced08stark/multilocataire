@@ -28,8 +28,10 @@ const BASE: Record<string, string> = {
   "--font-size-2xl": "2.5rem",
   "--font-weight-normal": "400",
   "--font-weight-bold": "700",
-  "--line-height-body": "1.6",
-  "--line-height-heading": "1.2",
+  // Hauteurs de ligne qui donnent des pixels entiers à chaque taille (14→21, 16→24, 20→25/30, 28→35, 40→50) :
+  // aucune position fractionnaire, donc une région ne change pas de rendu quand le contenu au-dessus grandit.
+  "--line-height-body": "1.5",
+  "--line-height-heading": "1.25",
   "--border-width": "1px",
   "--hairline": "1px",
   "--focus-ring-width": "3px",
