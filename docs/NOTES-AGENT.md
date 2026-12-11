@@ -96,7 +96,7 @@ Les branches sont produites par `bash scripts/create-demo-branches.sh` (un commi
 - [ ] **Relire les textes** des trois organisations fictives et des dictionnaires (ton, accords, écriture inclusive).
 - [ ] **Les noms fictifs** (« CSS de la Montagne », « Épiceries Boréal », « Compagnie Cirque Nord ») ne ressemblent pas trop à de vraies organisations.
 - [ ] `CODEOWNERS` désigne `@ced08stark` partout : dans une vraie organisation, deux équipes distinctes (commentaire dans le fichier).
-- [ ] Le Bicep et les commandes `az` n'ont pas été exécutés (pas de compte Azure ici) : relire avant un vrai déploiement.
+- [ ] Le Bicep et les commandes `az` n'ont pas été exécutés (pas de compte Azure ici). Guide pas à pas : [DEPLOIEMENT-AZURE.md](DEPLOIEMENT-AZURE.md) ; valider d'abord avec `az bicep build`.
 - [ ] Les workflows GitHub Actions n'ont pas encore tourné : à vérifier au premier envoi (voir ci-dessous).
 - [ ] Les polices viennent de Google Fonts via `next/font` (téléchargées au build, puis servies par l'application) : le build demande Internet.
 - [ ] `/_preview` répète les mêmes `id` (`hero-title`…) dans chaque colonne : page de développement seulement.
