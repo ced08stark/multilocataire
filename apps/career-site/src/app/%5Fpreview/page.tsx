@@ -16,6 +16,7 @@ const NEUTRAL: TenantTokens = {
 };
 
 export const dynamic = "force-dynamic";
+export const metadata = { title: "Aperçu · Sites carrières" };
 
 /** Développement seulement : les organisations témoins côte à côte, avec leur configuration. */
 export default async function PreviewPage({ searchParams }: { searchParams: Promise<{ locale?: string }> }) {
