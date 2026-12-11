@@ -10,12 +10,14 @@ interface HomeSectionsProps {
   tenant: Tenant;
   locale: Locale;
   dict: Dictionary;
+  /** Aperçu seulement : ajouté à chaque lien interne (?tenant=<slug>). */
+  linkQuery?: string;
 }
 
 /** Les sections de l'accueil, dans l'ordre et avec les variantes choisis par l'organisation. */
-export function HomeSections({ tenant, locale, dict }: HomeSectionsProps) {
+export function HomeSections({ tenant, locale, dict, linkQuery = "" }: HomeSectionsProps) {
   const { config, logoSrc } = tenant;
-  const jobsPath = pathFor(locale, { kind: "jobs" });
+  const jobsPath = pathFor(locale, { kind: "jobs" }) + linkQuery;
 
   return config.sections.map((section) => {
     switch (section.type) {
@@ -37,7 +39,7 @@ export function HomeSections({ tenant, locale, dict }: HomeSectionsProps) {
             key="jobList"
             variant={section.variant}
             title={section.title[locale]}
-            jobs={jobs.map((job) => toJobSummary(job, locale, dict))}
+            jobs={jobs.map((job) => toJobSummary(job, locale, dict, linkQuery))}
             labels={jobListLabels(dict)}
             actions={
               <>

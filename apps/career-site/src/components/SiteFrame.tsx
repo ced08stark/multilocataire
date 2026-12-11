@@ -12,11 +12,13 @@ interface SiteFrameProps {
   locale: Locale;
   dict: Dictionary;
   page: SitePage;
+  /** Aperçu seulement : ajouté à chaque lien interne (?tenant=<slug>) pour rester dans la même organisation. */
+  linkQuery?: string;
   children: ReactNode;
 }
 
 /** En-tête, contenu principal et pied de page communs à toutes les pages d'une organisation. */
-export function SiteFrame({ tenant, locale, dict, page, children }: SiteFrameProps) {
+export function SiteFrame({ tenant, locale, dict, page, linkQuery = "", children }: SiteFrameProps) {
   const { config, logoSrc } = tenant;
   const brandName = config.brand.name[locale];
   return (
@@ -24,10 +26,10 @@ export function SiteFrame({ tenant, locale, dict, page, children }: SiteFramePro
       <Header
         brandName={brandName}
         logoSrc={logoSrc}
-        homeHref={pathFor(locale, { kind: "home" })}
+        homeHref={pathFor(locale, { kind: "home" }) + linkQuery}
         navLabel={dict.nav.label}
-        links={[{ href: pathFor(locale, { kind: "jobs" }), label: dict.nav.jobs, current: page.kind === "jobs" }]}
-        languageSwitch={{ href: pathFor(otherLocale(locale), page), label: dict.languageSwitch.label, lang: dict.languageSwitch.lang }}
+        links={[{ href: pathFor(locale, { kind: "jobs" }) + linkQuery, label: dict.nav.jobs, current: page.kind === "jobs" }]}
+        languageSwitch={{ href: pathFor(otherLocale(locale), page) + linkQuery, label: dict.languageSwitch.label, lang: dict.languageSwitch.lang }}
         skipLinkLabel={dict.skipLink}
         mainId={MAIN_ID}
       />

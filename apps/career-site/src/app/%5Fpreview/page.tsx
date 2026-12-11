@@ -34,11 +34,14 @@ export default async function PreviewPage({ searchParams }: { searchParams: Prom
         <a href={`?locale=${otherLocale(locale)}`}>{dict.preview.otherLocale}</a>
       </div>
       <div className={styles.columns}>
-        {tenants.map((tenant) => (
+        {tenants.map((tenant) => {
+          // Chaque lien d'une colonne emporte son organisation ; le middleware la mémorise puis la retire de l'URL.
+          const linkQuery = `?tenant=${tenant.config.slug}`;
+          return (
           <section key={tenant.config.slug} className={styles.column} aria-label={tenant.config.brand.name[locale]}>
             <ThemeProvider tokens={tenant.config.tokens}>
-              <SiteFrame tenant={tenant} locale={locale} dict={dict} page={{ kind: "home" }}>
-                <HomeSections tenant={tenant} locale={locale} dict={dict} />
+              <SiteFrame tenant={tenant} locale={locale} dict={dict} page={{ kind: "home" }} linkQuery={linkQuery}>
+                <HomeSections tenant={tenant} locale={locale} dict={dict} linkQuery={linkQuery} />
               </SiteFrame>
             </ThemeProvider>
             <details className={styles.config}>
@@ -46,7 +49,8 @@ export default async function PreviewPage({ searchParams }: { searchParams: Prom
               <pre>{JSON.stringify(tenant.config, null, 2)}</pre>
             </details>
           </section>
-        ))}
+          );
+        })}
       </div>
     </main>
     </ThemeProvider>

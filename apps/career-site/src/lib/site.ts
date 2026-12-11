@@ -23,11 +23,11 @@ export function formatDate(isoDate: string, locale: Locale): string {
   return new Intl.DateTimeFormat(`${locale}-CA`, { dateStyle: "long", timeZone: "UTC" }).format(new Date(isoDate));
 }
 
-export function toJobSummary(job: Job, locale: Locale, dict: Dictionary): JobSummary {
+export function toJobSummary(job: Job, locale: Locale, dict: Dictionary, linkQuery = ""): JobSummary {
   return {
     id: job.id,
     title: job.title[locale],
-    href: pathFor(locale, { kind: "job", jobId: job.id }),
+    href: pathFor(locale, { kind: "job", jobId: job.id }) + linkQuery,
     location: job.location[locale],
     employmentType: dict.employmentTypes[job.employmentType],
     postedOn: formatDate(job.postedAt, locale),
