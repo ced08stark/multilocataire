@@ -54,6 +54,10 @@ Pas besoin de Docker sur le poste : Azure construit l'image à partir du dépôt
 az acr build -r $ACR -t career-sites:$VERSION -f infra/azure/Dockerfile .
 ```
 
+> Sous Windows, si la commande s'arrête sur `[WinError 3]` dans `node_modules` (chemins trop longs, que
+> `az` parcourt avant d'appliquer `.dockerignore`), construisez depuis une copie propre du commit :
+> `rm -rf /c/acrsrc && mkdir /c/acrsrc && git archive HEAD | tar -x -C /c/acrsrc && az acr build -r $ACR -t career-sites:$VERSION -f infra/azure/Dockerfile 'C:\acrsrc'`
+
 > Si Azure répond `TasksOperationsNotAllowed`, votre abonnement (souvent un essai gratuit) n'autorise pas la
 > construction dans le registre. Installez Docker Desktop, puis :
 > `az acr login -n $ACR && docker build -f infra/azure/Dockerfile -t $ACR.azurecr.io/career-sites:$VERSION . && docker push $ACR.azurecr.io/career-sites:$VERSION`
