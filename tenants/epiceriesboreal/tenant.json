@@ -28,7 +28,7 @@
     },
     {
       "type": "values",
-      "variant": "list",
+      "variant": "grid",
       "title": { "fr": "Ce qui nous distingue", "en": "What sets us apart" },
       "items": [
         {
@@ -43,7 +43,7 @@
     },
     {
       "type": "jobList",
-      "variant": "table",
+      "variant": "cards",
       "title": { "fr": "Nos offres d'emploi", "en": "Our job openings" },
       "limit": 5
     }
