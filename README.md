@@ -4,7 +4,21 @@
 
 > **In short (EN).** One Next.js app serves every career site. What an organization can change is validated data (design tokens, content, layout, approved variants), never a copy of the code. A component fix ships to all 100 sites in a single deployment, and visual and accessibility tests on every organization block any change that was not intended.
 
-🎥 Vidéo de présentation : [lien à ajouter]
+🎥 **Vidéo de présentation :** [voir la vidéo sur Google Drive](https://drive.google.com/file/d/1a3HTXGUCyzME1hdWCC1RVZY_83vE4qPK/view)
+
+## Démo en ligne
+
+La version de production est déployée sur **Azure Container Apps** (région Canada Central). Trois sites à essayer, tous servis par la même application :
+
+| Organisation | Lien |
+| --- | --- |
+| CSS de la Montagne | [Ouvrir le site](https://career-sites.bluegrass-adaebfc2.canadacentral.azurecontainerapps.io/?tenant=cssmontagne) |
+| Cirque Nord | [Ouvrir le site](https://career-sites.bluegrass-adaebfc2.canadacentral.azurecontainerapps.io/?tenant=cirquenord) |
+| Épiceries Boréal | [Ouvrir le site](https://career-sites.bluegrass-adaebfc2.canadacentral.azurecontainerapps.io/?tenant=epiceriesboreal) |
+
+Les 100 autres organisations ont été **générées par un script** (`tenants/_generate.ts`) pour éprouver l'architecture à l'échelle du défi. Elles sont en ligne aussi : remplacez la fin du lien par `?tenant=org-001` jusqu'à `?tenant=org-100` (par exemple [org-042](https://career-sites.bluegrass-adaebfc2.canadacentral.azurecontainerapps.io/?tenant=org-042)).
+
+> Le paramètre `?tenant=` sert seulement à la démo, faute de vrais noms de domaine : normalement, c'est le domaine qui détermine l'organisation. Le choix est mémorisé dans un cookie, donc un même navigateur affiche un seul site à la fois.
 
 ---
 
@@ -85,8 +99,8 @@ Quatre branches permettent de le vérifier :
 - **Zod** : un seul schéma pour valider, typer et documenter les configurations.
 - **pnpm + Turborepo + Changesets** : des paquets partagés, des builds en cache et des versions claires.
 - **Playwright + axe-core** : tests visuels et d'accessibilité pour chaque organisation.
-- **Docker + Azure Container Apps (Bicep)** : l'environnement de l'équipe est 100 % Azure. Le déploiement est fourni en mode `dry-run`, pour qu'il se lise sans compte Azure.
-- **Agent de code IA ([nom à préciser])** : je l'ai utilisé pour générer une partie du code à partir de mon cahier des charges, et pour m'aider à rédiger ce README. J'ai relu, testé et ajusté chaque partie. Les choix d'architecture et les compromis ci-dessus sont les miens.
+- **Docker + Azure Container Apps (Bicep)** : l'environnement de l'équipe est 100 % Azure. La production y est déployée, et le script de déploiement offre un mode `dry-run`, pour qu'il se lise sans compte Azure.
+- **Agent de code IA (Claude Code)** : je l'ai utilisé pour générer une partie du code à partir de mon cahier des charges, et pour m'aider à rédiger ce README. J'ai relu, testé et ajusté chaque partie. Les choix d'architecture et les compromis ci-dessus sont les miens.
 
 ## 8. Lancer le projet
 
